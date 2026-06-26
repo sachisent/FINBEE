@@ -1,4 +1,4 @@
-# 💰 MyFinance — Personal Accounts App
+# 🐝 FINBEE — Personal Finance App
 
 A personal finance web app built with **Next.js 16**, with a **switchable storage
 backend**: run on **SQLite** locally (zero setup) or **Firebase Firestore** in the

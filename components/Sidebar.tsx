@@ -15,7 +15,7 @@ export default function Sidebar() {
   return (
     <aside className="w-56 min-h-screen bg-slate-800 border-r border-slate-700 flex flex-col p-4 gap-1">
       <div className="mb-6 px-2">
-        <h1 className="text-xl font-bold text-indigo-400">💰 MyFinance</h1>
+        <h1 className="text-xl font-bold text-indigo-400">🐝 FINBEE</h1>
       </div>
       {links.map(({ href, label, icon: Icon }) => {
         const active = pathname === href;
